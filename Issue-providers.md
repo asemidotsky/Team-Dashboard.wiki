@@ -6,8 +6,10 @@ Jira native timetracking fields
 
 Field | Description
 ------------ | -------------
-timespent    | Time spent on the task (logged)
+timespent    | Time spent on the task. It is "Logged" field on the image below.
 timeestimate    |
-timeoriginalestimate    |
+timeoriginalestimate    | It is "Estimated" field on the image below.
 aggregatetimeestimate    |
-aggregatetimeoriginalestimate    |
+aggregatetimeoriginalestimate    | The sum of original estimates of child issues
+
+[[https://github.com/asemidotsky/Team-Dashboard/blob/master/docs/img/jira-time-tracking-widget.png|alt=Jira time tracking example]]
